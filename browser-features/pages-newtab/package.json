@@ -17,7 +17,7 @@
     "autoprefixer": "^10.4.23",
     "daisyui": "^5.5.14",
     "floating-ui": "^5.2.8",
-    "framer-motion": "^12.23.26",
+    "motion": "^12.23.26",
     "postcss": "^8.5.6",
     "react": "^19.2.3",
     "vite": "^7.3.0"
