@@ -6455,7 +6455,7 @@
           "npm:fp-ts@^2.16.11",
           "npm:i18next@^25.7.3",
           "npm:io-ts@^2.2.22",
-          "npm:rolldown-vite@^7.3.0",
+          "npm:rolldown-vite@8",
           "npm:solid-js@^1.9.10",
           "npm:solid-styled-jsx@~0.27.1",
           "npm:unplugin-swc@^1.5.9",
@@ -6473,7 +6473,7 @@
           "npm:birpc@4",
           "npm:fflate@~0.8.2",
           "npm:pathe@^2.0.3",
-          "npm:rolldown-vite@^7.3.0",
+          "npm:rolldown-vite@8",
           "npm:vite@*"
         ]
       },
@@ -6725,7 +6725,7 @@
       },
       "libs/solid-xul": {
         "dependencies": [
-          "npm:rolldown-vite@^7.3.0"
+          "npm:rolldown-vite@8"
         ],
         "packageJson": {
           "dependencies": [
